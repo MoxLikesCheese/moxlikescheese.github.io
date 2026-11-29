@@ -1,2 +1,33 @@
 <head>
+	<title>European Holocene Prehistory</title>
+	<link rel="icon" type="image/x-icon" href="hieroglyph.png">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="styles.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
 </head>
+
+<body>
+	<!-- Sidebar -->
+	<div class="w3-sidebar w3-bar-block w3-border-right" style="display:none" id="mySidebar">
+ 		 <button onclick="w3_close()" class="w3-bar-item w3-large button">Close &times;</button>
+ 		 <a href="index.html" class="w3-bar-item w3-button button">Prehistory of West Asia</a>
+     <a href="european_prehistory.html" class="w3-bar-item w3-button button">European Holocene Prehistory</a>
+     <a href="index.html" class="w3-bar-item w3-button button">Prehistory of West Asia</a>
+		 <a href="references.html" class="w3-bar-item w3-button button">About</a>
+    
+	</div>
+	<!-- Page Content -->
+	<button class="button" onclick="w3_open()">☰</button>	
+	<iframe src='https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vS4Er7MPSoH4IQCyaKmkdYrPQ9hpud-2xWwAJ3Ktevwa-tHVFzlqyViRm9sR20D2d0C6QdYfTzDwq03&font=Default&lang=en&initial_zoom=2&width=100%25&height=650' width='100%' height='650' webkitallowfullscreen mozallowfullscreen allowfullscreen frameborder='0'></iframe>
+	<script>
+		function w3_open() {
+		  document.getElementById("mySidebar").style.display = "block";
+		}
+		
+		function w3_close() {
+		  document.getElementById("mySidebar").style.display = "none";
+		}
+	</script>
+</body>
